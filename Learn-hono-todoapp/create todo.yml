@@ -1,0 +1,25 @@
+info:
+  name: create todo
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: http://localhost:3000/todos
+  body:
+    type: json
+    data: |+
+      {
+        "title": "4th todo",
+        "content": "hmmmm",
+        "completed": true,
+        "createdAt": "1970-01-01T00:00:00.000Z"
+      }
+
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,24 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+// bikin tipe data di prisma dlu baru untuk get, patch delete di folder todo 
+// pastiin di sqlite viewe udh ada table todo dan kolom dan tipe data yg tepat 
+
+model Todo {
+  id Int @id @default(autoincrement())
+  title String
+  content String
+  createdAt DateTime
+  completed Boolean
+}
+
+
